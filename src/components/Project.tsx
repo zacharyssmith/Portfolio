@@ -1,26 +1,43 @@
 import React from "react";
-import mock01 from '../assets/images/mock01.png';
-import mock02 from '../assets/images/mock02.png';
-import mock03 from '../assets/images/mock03.png';
-import mock04 from '../assets/images/mock04.png';
-import mock05 from '../assets/images/mock05.png';
-import mock06 from '../assets/images/mock06.png';
-import mock07 from '../assets/images/mock07.png';
-import mock08 from '../assets/images/mock08.png';
-import mock09 from '../assets/images/mock09.png';
-import mock10 from '../assets/images/mock10.png';
+import eagle from '../assets/images/eagle.jpg';
+import flowers from '../assets/images/flowers.jpg';
+import neon from '../assets/images/neon.jpg';
+import pinball from '../assets/images/pinball.jpg';
+import spaceNeedle from '../assets/images/spaceNeedle.jpg';
+import woodwork from '../assets/images/woodWork.jpg';
 import '../assets/styles/Project.scss';
 
 function Project() {
-    return(
-    <div className="projects-container" id="projects">
-        <h1>Personal Projects</h1>
-        <div className="projects-grid">
-            <div className="project">
-                <a href="https://www.filmate.club/" target="_blank" rel="noreferrer"><img src={mock10} className="zoom" alt="thumbnail" width="100%"/></a>
-                <a href="https://www.filmate.club/" target="_blank" rel="noreferrer"><h2>Filmate AI</h2></a>
-                <p>Developed movie finder app with semantic search and sentiment analysis using OpenAI GPT-3.5 Turbo, Qdrant, React, and Flask.</p>
-            </div>
+    return (
+        <div className="projects-container" id="projects">
+            <h1>Bio and Hobbies</h1>
+            <p>I grow up and went to primary school in southwestern Ohio, a rural village in the heart of farm land. Graduating with less than 100 students in my class. I was activley involved in multiple sports from a young age, but found I excelled at football and was recogized as an All-State athlete two years in a row. This experience taught me the value of dedication, hard work, and teamwork.</p>
+
+            <p>After high school, I attended Ohio University where I earned a Bachelor of Science degree in Computer Science. Being exposed for the first time to the world of software development, I was eager to learn about all the different aspects of programming and software engineering.</p>
+
+            <p>In my free time, I enjoy exploring various hobbies and interests that enrich my life outside of work. Photography of wildlife, flowers, and natural landscapes is one of my favorite activities. Pinball has in a newly discovered passion that has brought a lot of joy in my free time, leading me to coding, engineering, and maintaing various projects. Wood working is another passion that has been with me the longest. From whittling small toys for my siblings to building intricate furniture pieces, woodworking has been a rewarding hobby that has taught me patience and precision.</p>
+
+
+            <div className="projects-grid">
+                <div className="project">
+                    <img src={eagle} className="zoom" alt="thumbnail" width="100%" />
+                </div>
+                <div className="project">
+                    <img src={flowers} className="zoom" alt="thumbnail" width="100%" />
+                </div>
+                <div className="project">
+                    <img src={neon} className="zoom" alt="thumbnail" width="100%" />
+                </div>
+                <div className="project">
+                    <img src={pinball} className="zoom" alt="thumbnail" width="100%" />
+                </div>
+                <div className="project">
+                    <img src={spaceNeedle} className="zoom" alt="thumbnail" width="100%" />
+                </div>
+                <div className="project">
+                    <img src={woodwork} className="zoom" alt="thumbnail" width="100%" />
+                </div>
+                {/* 
             <div className="project">
                 <a href="https://yujisatojr.itch.io/highspeedchase" target="_blank" rel="noreferrer"><img src={mock09} className="zoom" alt="thumbnail" width="100%"/></a>
                 <a href="https://yujisatojr.itch.io/highspeedchase" target="_blank" rel="noreferrer"><h2>High Speed Chase</h2></a>
@@ -65,9 +82,9 @@ function Project() {
                 <a href="https://github.com/yujisatojr/submeowrine" target="_blank" rel="noreferrer"><img src={mock01} className="zoom" alt="thumbnail" width="100%"/></a>
                 <a href="https://github.com/yujisatojr/submeowrine" target="_blank" rel="noreferrer"><h2>Submeowrine</h2></a>
                 <p>Developed and released an Android mobile application using Java and Android Studio that runs a 2D shooting game.</p>
+            </div> */}
             </div>
         </div>
-    </div>
     );
 }
 

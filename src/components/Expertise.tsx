@@ -4,87 +4,145 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faReact, faDocker, faPython } from '@fortawesome/free-brands-svg-icons';
 import Chip from '@mui/material/Chip';
 import '../assets/styles/Expertise.scss';
+import { faCog, faDatabase, faDesktop } from "@fortawesome/free-solid-svg-icons";
 
-const labelsFirst = [
+//Backend Technical Skills
+const primaryBackend = [
+    "Java",
+    "Spring Boot",
+    "Spring Data",
+    "Spring JPA",
+    "JUnit",
+    "Mockito",
+    "Gradle",
+    "Maven",
+    "Hibernate",
+    "JWT",
+    "OAuth2"];
+
+const secondaryBackend = [
+    "Spring Batch", "Spring Cloud", "Spring Integration", "Spring Security",
+    "C#",
+    "PHP",
+    "Python",
+    "JDBC",
+    "Nexus",
+    "Laravel",
+    "Bash",
+    "Apache Solr",
+    "IBM MQ", "IBM MQExplorer", "IBM Integration Toolkit", "IBM WTX"];
+
+//Frontend Technical Skills
+const primaryFrontend = [
+    "Angular",
+    "Jasmine",
+    "RxJS",
     "React",
     "TypeScript",
     "JavaScript",
     "HTML5",
     "CSS3",
-    "SASS",
-    "Flask",
-    "Python",
-    "SQL",
-    "PostgreSQL",
-    "Postman"
+    "SASS"];
+
+const secondaryFrontend = [
+    "JSP",
+    "JQuery",
+    "Wordpress",
+    "HCL DX",
+    "Contentful"
 ];
 
-const labelsSecond = [
-    "Git",
-    "GitHub Actions",
+//Other Technical Skills
+const primaryDatabaseAndTools = [
+    "Microsoft SQL Server",
+    "MySQL",
     "Docker",
-    "AWS",
-    "Azure",
-    "Linux",
-    "Snowflake",
-    "Pandas",
-    "Selenium",
+    "AWS EC2", "AWS S3", "AWS Lambda", "AWS SQS", "AWS SNS",
+    "CI/CD",
+    "MQTT",
+    "Messaging Architectures",
+    "Event-Driven Architecture",
+    "Jenkins",
+    "Git", "SVN",
+    "GitHub Actions",
+    "Jira",
+    "Postman",
+    "SoapUI",
+    "Swagger",
 ];
 
-const labelsThird = [
-    "OpenAI",
-    "Groq",
-    "LangChain",
-    "Qdrant",
-    "Hugging Face",
-    "LlamaIndex",
-    "Streamlit",
+//Tools & Integrations
+const secondaryDatabaseAndTools = [
+    "DB2",
+    "Oracle",
+    "LDAP",
+    "ActiveDirectory",
+    "Azure DevOps",
+    "Apache Solr",
+    "OpenSearch"
 ];
+
 
 function Expertise() {
     return (
-    <div className="container" id="expertise">
-        <div className="skills-container">
-            <h1>Expertise</h1>
-            <div className="skills-grid">
-                <div className="skill">
-                    <FontAwesomeIcon icon={faReact} size="3x"/>
-                    <h3>Full Stack Web Development</h3>
-                    <p>I have built a diverse array of web applications from scratch using modern technologies such as React and Flask. I have a strong proficiency in the SDLC process and frontend + backend development.</p>
-                    <div className="flex-chips">
-                        <span className="chip-title">Tech stack:</span>
-                        {labelsFirst.map((label, index) => (
-                            <Chip key={index} className='chip' label={label} />
-                        ))}
+        <div className="container" id="expertise">
+            <div className="skills-container">
+                <h1>Full Stack Engineer</h1>
+                <div className="skills-grid">
+                    <div className="skill">
+                        <FontAwesomeIcon icon={faCog} size="3x" />
+                        <h3>Primary Back-End Skills:</h3>
+                        <div className="flex-chips">
+                            {primaryBackend.map((label, index) => (
+                                <Chip key={index} className='chip' label={label} />
+                            ))}
+                        </div>
                     </div>
-                </div>
-
-                <div className="skill">
-                    <FontAwesomeIcon icon={faDocker} size="3x"/>
-                    <h3>DevOps & Automation</h3>
-                    <p>Once the application is built, I help clients set up DevOps testing, CI/CD pipelines, and deployment automation to support the successful Go-Live.</p>
-                    <div className="flex-chips">
-                        <span className="chip-title">Tech stack:</span>
-                        {labelsSecond.map((label, index) => (
-                            <Chip key={index} className='chip' label={label} />
-                        ))}
+                    <div className="skill">
+                        <FontAwesomeIcon icon={faDesktop} size="3x" />
+                        <h3>Primary Front-End Skills:</h3>
+                        <div className="flex-chips">
+                            {primaryFrontend.map((label, index) => (
+                                <Chip key={index} className='chip' label={label} />
+                            ))}
+                        </div>
                     </div>
-                </div>
-
-                <div className="skill">
-                    <FontAwesomeIcon icon={faPython} size="3x"/>
-                    <h3>GenAI & LLM</h3>
-                    <p>Stay relevant in the market by leveraging the latest AI models in your projects. I have professional experience building enterprise grade GenAI-enabled solutions to empower intelligent decision making.</p>
-                    <div className="flex-chips">
-                        <span className="chip-title">Tech stack:</span>
-                        {labelsThird.map((label, index) => (
-                            <Chip key={index} className='chip' label={label} />
-                        ))}
+                    <div className="skill">
+                        <FontAwesomeIcon icon={faDatabase} size="3x" />
+                        <h3 className="secondary">Other Primary Technical Skills:</h3>
+                        <div className="flex-chips">
+                            {primaryDatabaseAndTools.map((label, index) => (
+                                <Chip key={index} className='chip' label={label} />
+                            ))}
+                        </div>
+                    </div>
+                    <div className="skill">
+                        <h3 className="secondary">Secondary Back-End Skills:</h3>
+                        <div className="flex-chips">
+                            {secondaryBackend.map((label, index) => (
+                                <Chip key={index} className='chip' label={label} />
+                            ))}
+                        </div>
+                    </div>
+                    <div className="skill">
+                        <h3 className="secondary">Secondary Front-End Skills:</h3>
+                        <div className="flex-chips">
+                            {secondaryFrontend.map((label, index) => (
+                                <Chip key={index} className='chip' label={label} />
+                            ))}
+                        </div>
+                    </div>
+                    <div className="skill">
+                        <h3>Other Secondary Technical Skills:</h3>
+                        <div className="flex-chips">
+                            {secondaryDatabaseAndTools.map((label, index) => (
+                                <Chip key={index} className='chip' label={label} />
+                            ))}
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
     );
 }
 

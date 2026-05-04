@@ -17,6 +17,15 @@
 
 .vertical-timeline-element h4 {
     color: rgb(39, 40, 34);
+
+    a {
+        text-decoration: underline;
+    }
+}
+
+.vertical-timeline-element ul {
+    color: rgb(39, 40, 34);
+    font-size: 16px;
 }
 
 .vertical-timeline-element span {
@@ -29,6 +38,10 @@
 
 .svg-inline--fa {
     color: white;
+}
+
+.vertical-timeline-element a {
+    color: rgb(39, 40, 34);
 }
 
 @media screen and (max-width: 1170px) {
