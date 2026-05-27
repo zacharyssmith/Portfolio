@@ -9,76 +9,82 @@ import { faCog, faDatabase, faDesktop } from "@fortawesome/free-solid-svg-icons"
 const primaryBackend = [
     "Java",
     "Spring Boot",
-    "Spring Data",
-    "Spring JPA",
-    "JUnit",
-    "Mockito",
-    "Gradle",
-    "Maven",
-    "Hibernate",
-    "JWT",
-    "OAuth2"];
+    "Spring Security",
+    "Spring Data / JPA",
+    "Node.js",
+    "REST API Design",
+    "JWT / Auth0",
+    "OAuth / SSO",
+    "Microservices",
+    "JUnit / Mockito"];
 
 const secondaryBackend = [
-    "Spring Batch", "Spring Cloud", "Spring Integration", "Spring Security",
-    "C#",
-    "PHP",
+    "Spring Batch",
+    "Spring Integration",
+    "Spring MVC",
+    "PHP / Laravel",
     "Python",
-    "JDBC",
-    "Nexus",
-    "Laravel",
-    "Bash",
-    "Apache Solr",
-    "IBM MQ", "IBM MQExplorer", "IBM Integration Toolkit", "IBM WTX"];
+    "Hibernate",
+    "Maven",
+    "Gradle",
+    "IBM IIB / MQ",
+    "IBM WTX",
+    "Tibco BW",
+    "SOAP / WSDL"];
 
 //Frontend Technical Skills
 const primaryFrontend = [
-    "Angular",
-    "Jasmine",
-    "RxJS",
-    "React",
+    "Angular (v16 / v20)",
+    "React / Redux",
     "TypeScript",
-    "JavaScript",
+    "JavaScript / ES6+",
+    "RxJS / Observables",
     "HTML5",
-    "CSS3",
-    "SASS"];
+    "SCSS / CSS3",
+    "Jasmine / Karma"];
 
 const secondaryFrontend = [
-    "JSP",
-    "JQuery",
-    "Wordpress",
-    "HCL DX",
-    "Contentful"
+    "Vue.js",
+    "jQuery",
+    "Bootstrap",
+    "Webpack",
+    "WCAG / Accessibility",
+    "Highcharts",
+    "Angular CDK",
+    "WordPress"
 ];
 
-//Other Technical Skills
+//Cloud, Data & DevOps
 const primaryDatabaseAndTools = [
-    "Microsoft SQL Server",
+    "AWS S3", "AWS Lambda", "AWS EC2",
+    "AWS RDS Aurora", "AWS DynamoDB",
+    "AWS SQS / SNS", "AWS CloudFormation",
+    "AWS API Gateway", "AWS Secrets Manager",
     "MySQL",
+    "Redis",
+    "Firebase",
+    "Snaplogic (ESB/ETL)",
     "Docker",
-    "AWS EC2", "AWS S3", "AWS Lambda", "AWS SQS", "AWS SNS",
-    "CI/CD",
-    "MQTT",
-    "Messaging Architectures",
-    "Event-Driven Architecture",
     "Jenkins",
-    "Git", "SVN",
-    "GitHub Actions",
-    "Jira",
+    "GitHub Actions / CI-CD",
+    "Git",
     "Postman",
-    "SoapUI",
     "Swagger",
 ];
 
-//Tools & Integrations
+//Secondary Cloud, Data & Tools
 const secondaryDatabaseAndTools = [
-    "DB2",
-    "Oracle",
-    "LDAP",
-    "ActiveDirectory",
-    "Azure DevOps",
+    "Azure Functions",
+    "Azure Cosmos DB",
+    "Azure Pipelines",
+    "MS SQL Server",
+    "Elasticsearch",
     "Apache Solr",
-    "OpenSearch"
+    "Flyway",
+    "Nexus",
+    "SonarQube",
+    "Cucumber / Gherkin",
+    "SoapUI"
 ];
 
 

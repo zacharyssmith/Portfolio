@@ -18,9 +18,8 @@ function Main() {
             <a href="https://www.linkedin.com/in/zach-smith/" target="_blank" rel="noreferrer"><LinkedInIcon /></a>
           </div>
           <h1>Zachary Smith</h1>
-          <p>Technical leader with 14 years of consulting experience. Full stack experience in design,
-            planning, and implementation. Specializing in integration and APIs of enterprise systems.</p>
-          <span>Senior Software Engineer | Seattle, Washington | Ohio University - BS CS | <a href="mailto:zach@zacharyssmith.com">zach@zacharyssmith.com</a> | On-site, Hybrid, or Remote</span>
+          <p>Senior Full-Stack Engineer and Technical Lead with 13+ years of consulting experience across banking, government, logistics, and material handling. Expert in Java/Spring Boot microservices, Angular, React, and AWS — owning full project lifecycles from architecture and design through production support. G2O Impact Award winner — the company's highest honor across 300+ employees. Open to full-time engineering roles where I can invest deeply in one team, codebase, and mission.</p>
+          <span>Senior Software Engineer | Seattle, Washington | Ohio University - BS CS | <a href="mailto:zs321007@gmail.com">zs321007@gmail.com</a> | On-site, Hybrid, or Remote</span>
 
           <div className="mobile_social_icons">
             <a href="https://github.com/zacharyssmith" target="_blank" rel="noreferrer"><GitHubIcon /></a>

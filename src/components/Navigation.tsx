@@ -17,7 +17,7 @@ import MenuIcon from '@mui/icons-material/Menu';
 import Toolbar from '@mui/material/Toolbar';
 
 const drawerWidth = 240;
-const navItems = [['Skills', 'expertise'], ['Work History', 'history'], ['Bio and Hobbies', 'projects']];
+const navItems = [['Skills', 'expertise'], ['Work History', 'history'], ['Projects', 'projects'], ['About Me', 'about']];
 
 //, ['Contact', 'contact']
 

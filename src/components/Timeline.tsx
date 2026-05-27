@@ -16,252 +16,222 @@ function Timeline() {
             className="vertical-timeline-element--work"
             contentStyle={{ background: 'white', color: 'rgb(39, 40, 34)' }}
             contentArrowStyle={{ borderRight: '7px solid  white' }}
-            date="Jun 2012 - present"
+            date="Jun 2012 – Present"
             iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
-            <h3 className="vertical-timeline-element-title">Lead Software Engineer Consultant</h3>
-            <h4 className="vertical-timeline-element-subtitle"><a href="https:g2o.com" target="_blank" rel="noreferrer">G2O</a> - Columbus, OH</h4>
+            <h3 className="vertical-timeline-element-title">Senior Full-Stack Engineer &amp; Technical Lead</h3>
+            <h4 className="vertical-timeline-element-subtitle"><a href="https://g2o.com" target="_blank" rel="noreferrer">G2O</a> (formerly ICC) — IT Consulting — Columbus, OH</h4>
 
             <ul>
               <li>
-                9 clients / 20+ projects in the banking, finance, retail, government, and warehouse fulfilment industries.
+                Delivered 10+ client engagements across banking, government, logistics, healthcare, and material handling — progressing from junior developer to senior engineer and program lead over 13+ years.
               </li>
               <li>
-                Leading teams of 2-15 developers, providing technical design and development guidance, code reviews, and mentoring.
+                G2O <strong>Impact Award</strong> recipient — the company's highest honor across 300+ employees — recognized for exceptional lead skills and outstanding client delivery.
               </li>
               <li>
-                Estimating level of effort for proposals, providing solution options, PoC design and development, and working directly with client stakeholders, training, and demos.</li>
-              <li>
-                Recognized and awarded multiple times for being an excellent developer, lead, and exceeding client expectations and delivering exceptional results.
+                Led teams of 2–15 developers; responsibilities included architecture design, code reviews, mentoring, sprint planning, and full project lifecycle ownership from requirements through production support.
               </li>
               <li>
-                Reporting Manager to other consultants; providing administrative management, guidance, mentoring, and placement recommendations.
+                Reporting Manager for up to 5 direct reports: performance reviews, compensation recommendations, PTO approvals, and career development guidance.
               </li>
-              <li>Interviewing potential candidates, providing feedback, and making hiring recommendations.</li>
+              <li>
+                Interviewed and evaluated full-stack engineering candidates; led client discovery sessions, built proof-of-concept solutions, scoped projects, and prepared technical proposals and cost estimates.
+              </li>
             </ul>
 
           </VerticalTimelineElement>
+
           <VerticalTimelineElement
             className="vertical-timeline-element--work"
-            date="Jan 2024 - Current"
+            date="Jan 2024 – Present"
             iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
-            <h3 className="vertical-timeline-element-title">Senior Full Stack Engineer Consultant</h3>
-            <h4 className="vertical-timeline-element-subtitle">G2O - Warehouse Management Client - Remote</h4>
+            <h3 className="vertical-timeline-element-title">Senior Full-Stack Engineer</h3>
+            <h4 className="vertical-timeline-element-subtitle">G2O / Crown Equipment — InfoLink 6 Global Fleet Management Platform — Remote</h4>
             <ul>
               <li>
-                Custom role management functionality in an existing application suite, automating customer personalization requests. Eliminated the need for development tickets and long waits for customer's requests.
+                Built a greenfield Angular 20 energy management module for InfoLink 6 — a global warehouse fleet management platform — including a real-time dashboard, configurable report generation (email/mobile), and equipment battery threshold controls.
               </li>
               <li>
-                Intoduced new functionality in a critical domain of an existing application suite that integrated with multiple applications and teams.
+                Engineered and maintained 20+ Java 17 Spring Boot microservices across ~10 repos, with JWT/Auth0 security, Spring Data/JPA, Redis caching, Flyway migrations, and AWS integrations (SQS, SNS, S3, DynamoDB, RDS Aurora).
               </li>
               <li>
-                Overcame limitations of existing frameworks and designs, introduced new functionality by enhancing frameworks and developing custom solutions.
+                Led the Custom Roles initiative: redesigned platform-wide authorization and delivered a role-creation wizard with a permission matrix grid spanning 15+ Angular repos, eliminating the need for manual development tickets for customer personalization requests.
               </li>
               <li>
-                New application developed with highly requested features to sell to their clients, first project developed using newly migrated infrastructure, and delivered in a short timeline and received excellent feedback from the client's business team.
+                Managed CI/CD via GitHub Actions; Jasmine/Karma for frontend unit tests; Mockito/JUnit for backend; integrated Snaplogic ETL pipelines and Firebase push notifications for mobile.
               </li>
               <li>
-                Full stack responsibilities, including backend development, API development, frontend development, and database design and development. In a cloud environment, integrating with multiple third-party systems to handle auth, notifications, and mobile capabilities.
-              </li>
-            </ul>
-          </VerticalTimelineElement>
-          <VerticalTimelineElement
-            className="vertical-timeline-element--work"
-            date="Nov 2023 - Mar 2025"
-            iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
-            icon={<FontAwesomeIcon icon={faBriefcase} />}
-          >
-            <h3 className="vertical-timeline-element-title">Lead Software Engineer Consultant</h3>
-            <h4 className="vertical-timeline-element-subtitle">G2O - State Agency Clients - Remote</h4>
-            <ul>
-              <li>
-                Support team lead for 3 state agencies’ public facing web applications, providing prompt turnaround of fixes, enhancements, and direct contact for client inquiries.
-              </li>
-              <li>
-                Mentored, trained, and provided guidance to a team of 2-5 developers, providing code reviews, technical design guidance, and development support.
-              </li>
-              <li>
-                Provided client guidance on future state of architecture with cost/effort level estimations and solution options. Advising their employees on standing up and migrating site ownership.
-              </li>
-              <li>
-                Provided training, onboarding, demos, bug fixes, content updates, and technical support.
-              </li>
-              <li>
-                Tech Stacks included: React, AWS S3, Lambda, Secrets Manager, SES, KMS, API Gateway, Form.io, OAuth, Elasticsearch, LAMP Stack, PHP, Jenkins, IBM CMS, HTML, SCSS, JavaScript, JQuery.
-              </li>
-            </ul>
-          </VerticalTimelineElement>
-          <VerticalTimelineElement
-            className="vertical-timeline-element--work"
-            date="Jun 2023 - Nov 2023"
-            iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
-            icon={<FontAwesomeIcon icon={faBriefcase} />}
-          >
-            <h3 className="vertical-timeline-element-title">Lead Software Engineer Consultant</h3>
-            <h4 className="vertical-timeline-element-subtitle">G2O - State of Ohio Education - Remote</h4>
-            <ul>
-              <li>
-                Designed, planned, implemented a LAMP stack for a public facing web application that provided students and teachers with shared digital resources.
-              </li>
-              <li>
-                React application, Laravel PHP REST services, MySQL, and AWS EC2. Jenkins setup and configured as CI/CD for the project.
-              </li>
-              <li>
-                Led a team of 4 developers, providing mentoring and guidance in being exposed to a new technical stack.
-              </li>
-              <li>
-                Worked closely with client technical team to get new application and infrastructure designed, documented, and implemented.
+                Worked across 3+ UI repos and 20+ total git repos simultaneously; introduced Docker for local development.
               </li>
             </ul>
           </VerticalTimelineElement>
 
           <VerticalTimelineElement
             className="vertical-timeline-element--work"
-            date="Feb 2020 - Aug 2023"
+            date="Jun 2023 – Jan 2024"
             iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
-            <h3 className="vertical-timeline-element-title">Lead Software Engineer Consultant</h3>
-            <h4 className="vertical-timeline-element-subtitle">G2O - State of Ohio IOP - Remote</h4>
+            <h3 className="vertical-timeline-element-title">Development Lead</h3>
+            <h4 className="vertical-timeline-element-subtitle">G2O / State of Ohio (OESCA, INFOhio) &amp; Everglades Foundation — Remote</h4>
             <ul>
               <li>
-                Led 13 projects, each with a different state agency and set of stakeholders, in migrating or creating public facing websites in the state's web content management system that was accessed by citizens of the state.
+                Led full-stack delivery of <strong>ohiopld.org</strong> (OESCA) — a professional learning catalog for Ohio educators — using React, Node.js, AWS, and Elasticsearch.
               </li>
               <li>
-                Projects ranged from lift and shift to fully custom builds. Including, but not limited to; React, Elasticsearch, ESRI Maps, Monster.com, Form.io, AWS, site analytics (Google Analytics, Piwik), and social media integrations (Facebook, Twitter/X, LinkedIn).
+                Led full-stack delivery of <strong>infohio.org</strong> — a LAMP stack application (React/TypeScript, PHP/Laravel, MySQL) with Apache server configuration and Jenkins CI/CD.
               </li>
               <li>
-                Worked closely with the client and the design teams to ensure designs and implementations worked with the CMS system and followed accessibility and WCAG standards. Using tools like BroswerStack, Lighthouse, and screen readers.
+                Development Lead for the Everglades Foundation's <strong>evergladesecoquest.org</strong> using Azure Functions, Cosmos DB, React, and Azure Pipelines.
               </li>
               <li>
-                Provided support and expertise to these agencies for enhancements, training, and issues, along with estimates and design solutions for each of the proposals to the state agencies.
-              </li>
-              <li>
-                Tech Stack: IBM CMS, React, HTML, SCSS, JavaScript, JQuery, AWS (S3, Lambda, Secrets Manager, SES, KMS, API Gateway), Form.io, OAuth
+                Led a team of developers across all three platforms; provided code reviews, technical guidance, bug fixes, enhancements, and direct client communication.
               </li>
             </ul>
           </VerticalTimelineElement>
 
           <VerticalTimelineElement
             className="vertical-timeline-element--work"
-            date="Nov 2019 - Feb 2020"
+            date="Feb 2020 – Aug 2023"
             iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
-            <h3 className="vertical-timeline-element-title">Senior Integration Engineer Consultant</h3>
-            <h4 className="vertical-timeline-element-subtitle">G2O - Regional Bank - Remote</h4>
+            <h3 className="vertical-timeline-element-title">Program Lead / Technical Lead</h3>
+            <h4 className="vertical-timeline-element-subtitle">G2O / State of Ohio — InnovateOhio Platform (IOP) — Remote</h4>
             <ul>
               <li>
-                Part of the integration team developing ESB flows/routes for different banking applications and services. Involved in the entire life cycle from initial business requirements to production deployments and support.
+                Directed a 3.5-year, 12-project program modernizing citizen-facing websites for 30+ Ohio state agencies within the state's enterprise web content management system.
               </li>
               <li>
-                Providing service endpoints to support account opening, customer support, P2P payments, and money transfers.
+                Architected custom React/Redux applications and reusable component libraries used across agencies; implemented AWS Lambda content feed pipelines and bulk upload workflows via S3.
               </li>
               <li>
-                Utilizing SOAP and REST APIs, MQ, and mainframe transactions in integrating applications using Tibco BW and Jenkins CI/CD pipelines.
+                Integrated SSO/OAuth, RSA key-pair auth, and WCAG accessibility compliance with screen reader support; third-party integrations with Monster.com, Form.io, ESRI Maps, and social media platforms.
+              </li>
+              <li>
+                Owned the full project lifecycle per agency: requirements gathering, architecture, build, and up to 12 months of post-launch production support.
+              </li>
+              <li>
+                Tech stack: IBM CMS, React, HTML, SCSS, JavaScript, jQuery, AWS (S3, Lambda, Secrets Manager, SES, KMS, API Gateway), Form.io, OAuth.
               </li>
             </ul>
           </VerticalTimelineElement>
 
           <VerticalTimelineElement
             className="vertical-timeline-element--work"
-            date="Feb 2017 - Oct 2019"
+            date="Nov 2019 – Feb 2020"
             iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
-            <h3 className="vertical-timeline-element-title">Lead Integration Engineer Consultant</h3>
-            <h4 className="vertical-timeline-element-subtitle">G2O - Health and Safety Sales Client - Remote</h4>
+            <h3 className="vertical-timeline-element-title">Senior Integration Developer</h3>
+            <h4 className="vertical-timeline-element-subtitle">G2O / M&amp;T Bank — Remote</h4>
             <ul>
               <li>
-                Designed, planned, and implemented two internal applications to support the client's sales team in creating and tracking bids sent out to vendors. Providing the users with history and suggested pricing in the application.
+                ESB developer on the integration team: developed and promoted changes through multiple environments using Tibco BW Designer, IBM MQ, and Jenkins CI/CD pipelines.
               </li>
               <li>
-                Improved user's productivity by eliminating manual excel sheet calculations and look ups.
+                Built Spring Boot REST business service APIs with security framework for client authorization; supported account opening, customer support, P2P payments, and money transfers.
               </li>
               <li>
-                Created full application environment: Java, Spring Data, Spring MVC, Vue.js, Microsoft SQL Server, Apache Solr, Active Directory, Amazon S3, Jenkins, GitHub, Apache Tomcat, JUnit, Maven, Ruby, Watir for automated testing.
+                Provided Jenkins CI/CD guidance and setup assistance to the broader development team; used TFS for project planning and capacity tracking.
               </li>
             </ul>
           </VerticalTimelineElement>
 
           <VerticalTimelineElement
             className="vertical-timeline-element--work"
-            date="Dec 2015 - Jan 2017"
+            date="Feb 2017 – Oct 2019"
             iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
-            <h3 className="vertical-timeline-element-title">Senior Integration Engineer Consultant</h3>
-            <h4 className="vertical-timeline-element-subtitle">G2O - National Shipping and Logistics Client - Remote</h4>
+            <h3 className="vertical-timeline-element-title">Technical Lead</h3>
+            <h4 className="vertical-timeline-element-subtitle">G2O / Sarnova — Medical Supply Retail — Remote</h4>
             <ul>
               <li>
-                Involved in analyzing BRD and determined MVP for initial release. Gap analysis of client's current capabilities and desired functionality.
+                Led architecture and delivery of two internal full-stack applications (Bids and Rewards systems) for the client's sales team, replacing manual Excel workflows and reducing lookup and calculation time significantly.
               </li>
               <li>
-                Designed, estimated, and received approval from client for new integration flows and services. Sprint based planning and retrospectives (1 to 3-week iterations).
+                Built the full application environment: Java/Spring Boot, Spring Data/JPA, Spring Batch, Vue.js, MS SQL Server, Apache Solr, Amazon S3, Active Directory/LDAP, Jenkins, Maven, and JUnit with Ruby/Watir automation testing.
               </li>
               <li>
-                Led team of developers; mentoring, code reviews, and lunch and learn training sessions.
+                Owned Epic/Feature/Story planning, client requirement gathering, full project time/cost estimates; worked directly with the client architect on architecture decisions.
               </li>
               <li>
-                Involved in entire life cycle from initial business requirements to production deployments and support.
-              </li>
-              <li>
-                Integration with multiple E-commerce and third party APIs.
+                Implemented data migration from legacy systems and executed full knowledge transfer handoff.
               </li>
             </ul>
           </VerticalTimelineElement>
 
           <VerticalTimelineElement
             className="vertical-timeline-element--work"
-            date="Jun 2013 - Dec 2015"
+            date="Dec 2015 – Jan 2017"
             iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
-            <h3 className="vertical-timeline-element-title">Integration Engineer Consultant</h3>
-            <h4 className="vertical-timeline-element-subtitle">G2O - Regional Banking Client</h4>
+            <h3 className="vertical-timeline-element-title">Senior Developer / Technical Lead</h3>
+            <h4 className="vertical-timeline-element-subtitle">G2O / Genco–FedEx — Logistics — Remote</h4>
             <ul>
               <li>
-                Designed, planned, developed multiple SOA services in a new Enterprise Service Bus, using IBM IIB, Java and Spring REST services, and MQ.
+                Led the REST service integration team for a warehouse fulfillment platform; performed gap analysis of current capabilities vs. desired functionality and scoped the MVP.
               </li>
               <li>
-                Our team provided the client's front-end teams and vendor's a full SOA implementation to support opening new accounts, transferring funds, applying for loans, and customer support management.
+                Designed, estimated, and received client approval for new integration flows and services; led the team through sprint-based planning and retrospectives (1–3 week iterations).
               </li>
               <li>
-                Promoted over the 3.5 year engagement to a technical lead and took on integration architect responsibilities.
-              </li>
-              <li>
-                Our work led to the client becoming a leader in it's region and selling the company to a national bank.
-              </li>
-              <li>
-                Tech Stack: MQ, IIB, WTX, REST, Spring-data, SOAP, JSON, XML, WSDL, XSD,
-                Maven, SVN, Nexus, Sonar, JMS, Ruby, Cucumber, SoapUi, Data Power
+                Mentored developers via code reviews and lunch-and-learn training sessions; owned full lifecycle from business requirements through production deployment and support.
               </li>
             </ul>
           </VerticalTimelineElement>
 
           <VerticalTimelineElement
             className="vertical-timeline-element--work"
-            date="Jun 2012 - Jun 2013"
+            date="Jun 2013 – Dec 2015"
             iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
-            <h3 className="vertical-timeline-element-title">In-house developer</h3>
-            <h4 className="vertical-timeline-element-subtitle">G2O</h4>
+            <h3 className="vertical-timeline-element-title">Integration Developer → Technical Lead → Integration Architect</h3>
+            <h4 className="vertical-timeline-element-subtitle">G2O / First Niagara Financial Group — Banking</h4>
             <ul>
               <li>
-                Completed 6 month boot camp, creating a functioning point-of-sale system using Java and Java Swing.
+                Progressed from developer to technical lead to integration architect over a 2.5-year SOA services engagement — one of the most accelerated career progressions in the team's history.
               </li>
               <li>
-                Assisted project team in fixing bugs and writing automation test while gaining knowledge in enterprise Java applications.
+                Designed and built enterprise service bus integrations using IBM IIB, IBM MQ, Java/Spring, and REST/SOAP — supporting account opening, fund transfers, loan applications, and customer management for front-end teams and vendors.
               </li>
               <li>
-                Tech Stack: Java, Spring, Ruby, Cucumber, Watir, Selenium, JUnit
+                Built automated regression test suites using Ruby/Cucumber/Gherkin/Jenkins/SoapUI; created services with real-time credit card statement retrieval and PII masking from third-party vendors.
+              </li>
+              <li>
+                Managed SVN repository; responsible for DEV and TEST environment deployments and promotion requests across the full development lifecycle.
               </li>
             </ul>
           </VerticalTimelineElement>
+
+          <VerticalTimelineElement
+            className="vertical-timeline-element--work"
+            date="Jun 2012 – Jun 2013"
+            iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
+            icon={<FontAwesomeIcon icon={faBriefcase} />}
+          >
+            <h3 className="vertical-timeline-element-title">Junior Developer / Trainee</h3>
+            <h4 className="vertical-timeline-element-subtitle">G2O — In-House Training &amp; Huntington Bank</h4>
+            <ul>
+              <li>
+                Completed G2O's intensive developer training program covering OOP design, unit testing, database design, application construction, design patterns, refactoring, frameworks, and agile methodology.
+              </li>
+              <li>
+                Contributed to an agile loan application project at Huntington Bank: logged and fixed defects in JSP, CSS, JavaScript, SQL, and Java; built automation tests using Ruby, Cucumber, Gherkin, and Jenkins.
+              </li>
+              <li>
+                Tech stack: Java, Spring, JUnit, SQL, Ruby, Cucumber, Watir, Selenium, Jenkins.
+              </li>
+            </ul>
+          </VerticalTimelineElement>
+
         </VerticalTimeline>
       </div>
     </div>
