@@ -1,13 +1,39 @@
 import React from "react";
 import Chip from '@mui/material/Chip';
 import OpenInNewIcon from '@mui/icons-material/OpenInNew';
+import Gallery, { GalleryPhoto } from './Gallery';
 import eagle from '../assets/images/eagle.jpg';
 import flowers from '../assets/images/flowers.jpg';
 import neon from '../assets/images/neon.jpg';
 import pinball from '../assets/images/pinball.jpg';
 import spaceNeedle from '../assets/images/spaceNeedle.jpg';
 import woodwork from '../assets/images/woodWork.jpg';
+import pineapple from '../assets/images/pineapple.jpg';
+import beach from '../assets/images/beach.jpg';
+import ferry from '../assets/images/ferry.jpg';
+import flamingo from '../assets/images/flamingo.jpg';
+import goldfish from '../assets/images/gold_fish.jpg';
+import hummingbird from '../assets/images/hummingbird.jpg';
+import moon from '../assets/images/moon.jpg';
+import sunset from '../assets/images/sunset.jpg';
 import '../assets/styles/Project.scss';
+
+const hobbiesPhotos: GalleryPhoto[] = [
+    { src: eagle, alt: 'Eagle in flight' },
+    { src: flowers, alt: 'Flower photography' },
+    { src: neon, alt: 'Neon lights' },
+    { src: pinball, alt: 'Pinball machine' },
+    { src: spaceNeedle, alt: 'Seattle Space Needle' },
+    { src: woodwork, alt: 'Woodworking project' },
+    { src: pineapple, alt: 'Pineapple blooming' },
+    { src: beach, alt: 'Rocky Beach' },
+    { src: ferry, alt: 'Ferry crossing' },
+    { src: flamingo, alt: 'Flamingo' },
+    { src: goldfish, alt: 'Goldfish' },
+    { src: hummingbird, alt: 'Hummingbird' },
+    { src: moon, alt: 'Moon' },
+    { src: sunset, alt: 'Sunset' },
+];
 
 const addascoreTech = [
     "React", "TypeScript", "Vite",
@@ -65,26 +91,7 @@ function Project() {
                     Outside of work, I'm a hobby photographer, woodworker, and avid pinball player — I compete in local leagues and tournaments, which directly inspired building AddaScore. I also enjoy mountain biking, gardening, and tinkering with home automation systems on Home Assistant and Raspberry Pi.
                 </p>
 
-                <div className="projects-grid">
-                    <div className="project">
-                        <img src={eagle} className="zoom" alt="Eagle photography" width="100%" />
-                    </div>
-                    <div className="project">
-                        <img src={flowers} className="zoom" alt="Flower photography" width="100%" />
-                    </div>
-                    <div className="project">
-                        <img src={neon} className="zoom" alt="Neon photography" width="100%" />
-                    </div>
-                    <div className="project">
-                        <img src={pinball} className="zoom" alt="Pinball" width="100%" />
-                    </div>
-                    <div className="project">
-                        <img src={spaceNeedle} className="zoom" alt="Seattle Space Needle" width="100%" />
-                    </div>
-                    <div className="project">
-                        <img src={woodwork} className="zoom" alt="Woodworking" width="100%" />
-                    </div>
-                </div>
+                <Gallery photos={hobbiesPhotos} />
             </div>
         </>
     );
